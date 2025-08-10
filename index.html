@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projeto Web Simples</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <h1>Bem-vindo ao Meu Projeto Web</h1>
+        <nav>
+            <ul>
+                <li><a href="#inicio">Início</a></li>
+                <li><a href="#sobre">Sobre</a></li>
+                <li><a href="#galeria">Galeria</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="inicio" class="secao">
+            <h2>Início</h2>
+            <div class="conteudo-flex">
+                <div class="texto">
+                    <p>Este é um exemplo de projeto web simples utilizando HTML e CSS . Aqui você encontrará exemplos de como estruturar uma página web básica com diferentes seções.</p>
+                    <p>Navegue pelo menu acima para explorar as diferentes seções deste projeto.</p>
+                </div>
+                <div class="imagem">
+                    <img src="img/foto6.jpg" alt="Desenvolvimento Web" class="imagem-principal">
+                </div>
+            </div>
+        </section>
+
+        <section id="sobre" class="secao">
+            <h2>Sobre o Projeto</h2>
+            <div class="conteudo-flex">
+                <div class="imagem">
+                    <img src="img/foto5.jpg" alt="Sobre o Projeto" class="imagem-secundaria">
+                </div>
+                <div class="texto">
+                    <p>Este projeto foi criado como um exemplo de aplicação web simples utilizando as principais tecnologias front-end:</p>
+                    <ul class="lista-tecnologias">
+                        <li><strong>HTML5</strong> - Para estruturação do conteúdo</li>
+                        <li><strong>CSS</strong> - Para estilização e layout responsivo</li>
+                        
+                    </ul>
+                    <p>O objetivo é demonstrar como estas tecnologias podem ser combinadas para criar uma experiência ao usuário agradável e funcional.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="galeria" class="secao">
+            <h2>Galeria de Imagens</h2>
+            <p>Clique nas imagens para ampliá-las</p>
+            <div class="galeria-grid">
+                <div class="item-galeria" data-descricao="Paisagem montanhosa com rio refletindo o céu azul">
+                    <img src="img/foto1.jpg" alt="Paisagem 1">
+                </div>
+                <div class="item-galeria" data-descricao="Praia tropical ao pôr do sol">
+                    <img src="img/foto2.jpg" alt="Paisagem 2">
+                </div>
+                <div class="item-galeria" data-descricao="Floresta densa com neblina">
+                    <img src="img/foto3.jpg" alt="Paisagem 3">
+                </div>
+                <div class="item-galeria" data-descricao="Montanhas cobertas de neve">
+                    <img src="img/foto4.jpg" alt="Paisagem 4">
+                </div>
+            </div>
+            <div id="modal" class="modal">
+                <span class="fechar-modal">&times;</span>
+                <img class="modal-conteudo" id="img-ampliada">
+                <div id="descricao-modal"></div>
+            </div>
+        </section>
+
+        <section id="contato" class="secao">
+            <h2>Entre em Contato</h2>
+            <div class="conteudo-flex">
+                <div class="texto">
+                    <p>Preencha o formulário abaixo para entrar em contato conosco:</p>
+                    <form id="formulario-contato">
+                        <div class="campo-form">
+                            <label for="nome">Nome:</label>
+                            <input type="text" id="nome" name="nome" required>
+                        </div>
+                        <div class="campo-form">
+                            <label for="email">Email:</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="campo-form">
+                            <label for="mensagem">Mensagem:</label>
+                            <textarea id="mensagem" name="mensagem" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="botao-enviar">Enviar Mensagem</button>
+                        
+                    </form><br>
+                    Acesse meu site favorito: <a href="https://www.youtube.com/c/CursoemV%C3%ADdeo" target="_blank">Curso em Video</a>
+
+                    <div id="mensagem-sucesso" class="mensagem-sucesso escondido">Mensagem enviada com sucesso!</div>
+                </div>
+                <div class="imagem">
+                    <img src="img/foto7.jpg" alt="Contato" class="imagem-secundaria">
+                </div>
+            </div>
+        </section>
+    </main>
+
+    
+
+    <footer>
+        <p>&copy; 2025 Meu Projeto Web Simples. FERRAMENTAS DA PROGRAMAÇÃO WEB Uninter.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
